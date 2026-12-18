@@ -18,7 +18,7 @@
 - 🌐 I also develop high-code solutions with **React, TypeScript, Node.js and .NET**.
 - 🤖 I use **AI in my daily development work**: integrations through APIs and **MCP (Model Context Protocol)**, and AI-assisted workflows.
 - 🎓 Degree in Systems Analysis and Development from Centro Universitário UNA.
-- 🔎 **Open to new opportunities** as an OutSystems or Full Stack Developer.
+- 🚀 My goal is to keep **growing technically and professionally**. I'm **open to new opportunities** and challenges as an OutSystems or Full Stack Developer, where I can contribute with my experience, learn from strong teams and grow along with the company.
 
 ## Tech stack
 
@@ -52,6 +52,6 @@
 
 Sou desenvolvedor de software em Belo Horizonte (MG). Trabalho com **OutSystems** (Traditional, Reactive e Mobile), SQL e integrações de APIs, e também desenvolvo em **React, TypeScript, Node.js e .NET**. Uso Inteligência Artificial no dia a dia, com integrações via APIs e **MCP**. Formado em Análise e Desenvolvimento de Sistemas pela UNA.
 
-Estou **aberto a novas oportunidades**. Conheça meu portfólio: [lucasmadudeveloper.github.io](https://lucasmadudeveloper.github.io)
+Meu objetivo é continuar **evoluindo técnica e profissionalmente**. Estou **aberto a novas oportunidades** e desafios em que eu possa contribuir com a minha experiência, aprender com times fortes e crescer junto com a empresa. Conheça meu portfólio: [lucasmadudeveloper.github.io](https://lucasmadudeveloper.github.io)
 
 </details>
